@@ -1131,6 +1131,10 @@
       const seekbar = wrap.querySelector('.video-seekbar');
       const timeEl = wrap.querySelector('.video-time');
 
+      video.muted = true;
+      video.defaultMuted = true;
+      video.volume = 0;
+
       function updateSeek() {
         if (!video.duration) return;
         seekbar.value = (video.currentTime / video.duration) * 100;
