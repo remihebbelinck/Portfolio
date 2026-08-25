@@ -848,18 +848,13 @@
       </div>
       <div class="about-content">
         <div class="eyebrow">Over mij</div>
-        <h3>Student AI-engineer</h3>
+        <h3>Student AI-engineer<br>met focus op <em>computer vision</em></h3>
         <p>Ik studeer aan <strong>Howest in Kortrijk</strong> en bouw applicaties waarbij modellen echt iets doen — bewegingen detecteren, video's analyseren, content genereren.</p>
         <p>Van MediaPipe-gebaseerde oefendetectie, VideoMAE-modellen die voetbalacties herkennen in matchvideo's, tot RAG-pipelines — mijn projecten draaien steeds rond hetzelfde idee: <strong>ruwe data omzetten naar bruikbare output via AI</strong>.</p>
         <div class="skills-section">
           <div class="skills-label">Technologieën</div>
           <div class="skill-chips">
             <span class="chip">Python</span>
-            <span class="chip">Pandas</span>
-            <span class="chip">NumPy</span>
-            <span class="chip">Scikit-learn</span>
-            <span class="chip">Matplotlib</span>
-            <span class="chip">Seaborn</span>
             <span class="chip">Flask</span>
             <span class="chip">MediaPipe</span>
             <span class="chip">PyTorch</span>
@@ -887,147 +882,7 @@
 
     <div class="projects-list fade-in">
 
-      <!-- 1 — Snore Detector -->
-      <div class="project-row">
-        <div class="project-img">
-          <span class="project-tag tag-iot">IoT</span>
-          <span class="project-year">2024</span>
-          <img src="media/IMG_20240615_154458.jpg" alt="Snore Detector" />
-        </div>
-        <div class="project-info">
-          <h3>Snore Detector</h3>
-          <p class="lead">Een slaapmonitor gebaseerd op een Raspberry Pi die decibelniveaus meet en een alarm activeert bij overschrijding van een ingestelde drempel.</p>
-          <ul class="highlights">
-            <li>Raspberry Pi + decibelmeetsensor</li>
-            <li>Realtime geluidsmeting met drempeldetectie</li>
-            <li>Webinterface met HTML / CSS / JavaScript</li>
-            <li>Python backend voor sensoraansturing</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">Raspberry Pi</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">HTML / CSS</span>
-            <span class="tech-tag">JavaScript</span>
-          </div>
-          <a href="https://www.instructables.com/Snore-Detector/" target="_blank" class="project-link">
-            Bekijk op Instructables
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- 2 — Loopladder -->
-      <div class="project-row flip">
-        <div class="project-img">
-          <span class="project-tag tag-team">Team · IoT</span>
-          <span class="project-year">2025</span>
-          <img src="media/Picture1.png" alt="Interactieve Loopladder" />
-        </div>
-        <div class="project-info">
-          <h3>Interactieve Loopladder</h3>
-          <p class="lead">IoT-teamproject met 24 zelfgemaakte druksensoren die via Raspberry Pi en WebSockets real-time feedback geven in een spelwebapplicatie. Rol: Scrum Master.</p>
-          <ul class="highlights">
-            <li>24 analoge kanalen via MCP3008 ADC-chips (SPI)</li>
-            <li>Baseline-kalibratie & debouncing voor betrouwbare detectie</li>
-            <li>Real-time WebSocket koppeling hardware ↔ browser</li>
-            <li>7-pagina webapp met live spelweergave & klassement</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">Raspberry Pi</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Flask</span>
-            <span class="tech-tag">Flask-SocketIO</span>
-            <span class="tech-tag">MySQL</span>
-            <span class="tech-tag">WebSockets</span>
-            <span class="tech-tag">Agile / Scrum</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3 — IPitup -->
-      <div class="project-row">
-        <div class="project-img video-wrap contain-media">
-          <span class="project-tag tag-industry">Industry</span>
-          <span class="project-year">2025</span>
-          <video class="project-video" playsinline preload="metadata">
-            <source src="media/Video Project.mp4" type="video/mp4">
-          </video>
-          <div class="video-controls">
-            <button class="video-btn" aria-label="Play/Pause">
-              <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-            </button>
-            <input type="range" class="video-seekbar" min="0" max="100" value="0" step="0.1">
-            <span class="video-time">0:00 / 0:00</span>
-          </div>
-        </div>
-        <div class="project-info">
-          <h3>Fitness Webapplicatie — IPitup</h3>
-          <p class="lead">Computer vision webapplicatie die via camera push-ups, pull-ups, dips en valpreventietests automatisch detecteert en telt. Gebouwd in samenwerking met IPitup.</p>
-          <ul class="highlights">
-            <li>MediaPipe: 33 lichaamspunten per frame voor posedetectie</li>
-            <li>Herhalingstelling via hoekmeting (bv. ellebooghoek)</li>
-            <li>Balans- en looptests voor valpreventie bij kinesisten</li>
-            <li>Docker-gecontaineriseerde architectuur (Laravel + Python server)</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">MediaPipe</span>
-            <span class="tech-tag">OpenCV</span>
-            <span class="tech-tag">Python / Flask</span>
-            <span class="tech-tag">Laravel</span>
-            <span class="tech-tag">Tailwind CSS</span>
-            <span class="tech-tag">Socket.IO</span>
-            <span class="tech-tag">Docker</span>
-          </div>
-          <div class="video-cta">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 5 5 12 12 19"/></svg>
-            Check de video
-          </div>
-        </div>
-      </div>
-
-      <!-- 4 — AI Meal Planner -->
-      <div class="project-row flip">
-        <div class="project-img video-wrap">
-          <span class="project-tag tag-ai">AI · RAG</span>
-          <span class="project-year">Zijproject</span>
-          <video class="project-video" playsinline preload="metadata">
-            <source src="media/Video Project 1.mp4" type="video/mp4">
-          </video>
-          <div class="video-controls">
-            <button class="video-btn" aria-label="Play/Pause">
-              <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-            </button>
-            <input type="range" class="video-seekbar" min="0" max="100" value="0" step="0.1">
-            <span class="video-time">0:00 / 0:00</span>
-          </div>
-        </div>
-        <div class="project-info">
-          <h3>AI Maaltijdplanner</h3>
-          <p class="lead">Volledig lokaal draaiende AI-app die gepersonaliseerde maaltijdplannen genereert op basis van dieetvoorkeuren, allergieën en lichaamsgegevens — inclusief boodschappenlijst.</p>
-          <ul class="highlights">
-            <li>Lokaal LLM via Ollama + LLaMA 3.2 (geen externe API nodig)</li>
-            <li>RAG-pipeline: ingrediënten matchen aan OpenFoodFacts producten</li>
-            <li>Gepersonaliseerde calorieberekening via BMR / TDEE</li>
-            <li>AI-gegenereerde receptfoto's via Pollinations.AI</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">Streamlit</span>
-            <span class="tech-tag">Ollama / LLaMA 3.2</span>
-            <span class="tech-tag">ChromaDB</span>
-            <span class="tech-tag">Sentence Transformers</span>
-            <span class="tech-tag">OpenFoodFacts</span>
-            <span class="tech-tag">MCP</span>
-          </div>
-          <div class="video-cta" style="justify-content:flex-end;">
-            Check de video
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5 — Football AI -->
+      <!-- 1 — Football AI -->
       <div class="project-row">
         <div class="project-img video-wrap contain-media">
           <span class="project-tag tag-research">Research</span>
@@ -1065,7 +920,7 @@
         </div>
       </div>
 
-      <!-- 6 — Stage ONC -->
+      <!-- 2 — Stage ONC -->
       <div class="project-row flip">
         <div class="project-img">
           <span class="project-tag tag-stage">Stage · Enterprise</span>
@@ -1083,7 +938,7 @@
           </ul>
           <div class="tech-stack">
             <span class="tech-tag">Angular 19</span>
-            <span class="tech-tag">ASP.NET Core (.NET 10)</span>
+            <span class="tech-tag">ASP.NET Core (.NET 9)</span>
             <span class="tech-tag">Azure OpenAI</span>
             <span class="tech-tag">SignalR</span>
             <span class="tech-tag">Keycloak</span>
@@ -1091,6 +946,146 @@
             <span class="tech-tag">Azure Container Apps</span>
             <span class="tech-tag">SQL Server</span>
           </div>
+        </div>
+      </div>
+
+      <!-- 3 — AI Meal Planner -->
+      <div class="project-row">
+        <div class="project-img video-wrap">
+          <span class="project-tag tag-ai">AI · RAG</span>
+          <span class="project-year">Zijproject</span>
+          <video class="project-video" muted playsinline preload="metadata">
+            <source src="media/Video Project 1.mp4" type="video/mp4">
+          </video>
+          <div class="video-controls">
+            <button class="video-btn" aria-label="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            </button>
+            <input type="range" class="video-seekbar" min="0" max="100" value="0" step="0.1">
+            <span class="video-time">0:00 / 0:00</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>AI Maaltijdplanner</h3>
+          <p class="lead">Volledig lokaal draaiende AI-app die gepersonaliseerde maaltijdplannen genereert op basis van dieetvoorkeuren, allergieën en lichaamsgegevens — inclusief boodschappenlijst.</p>
+          <ul class="highlights">
+            <li>Lokaal LLM via Ollama + LLaMA 3.2 (geen externe API nodig)</li>
+            <li>RAG-pipeline: ingrediënten matchen aan OpenFoodFacts producten</li>
+            <li>Gepersonaliseerde calorieberekening via BMR / TDEE</li>
+            <li>AI-gegenereerde receptfoto's via Pollinations.AI</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag">Streamlit</span>
+            <span class="tech-tag">Ollama / LLaMA 3.2</span>
+            <span class="tech-tag">ChromaDB</span>
+            <span class="tech-tag">Sentence Transformers</span>
+            <span class="tech-tag">OpenFoodFacts</span>
+            <span class="tech-tag">MCP</span>
+          </div>
+          <div class="video-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 5 5 12 12 19"/></svg>
+            Check de video
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 — IPitup -->
+      <div class="project-row flip">
+        <div class="project-img video-wrap contain-media">
+          <span class="project-tag tag-industry">Industry</span>
+          <span class="project-year">2025</span>
+          <video class="project-video" muted playsinline preload="metadata">
+            <source src="media/Video Project.mp4" type="video/mp4">
+          </video>
+          <div class="video-controls">
+            <button class="video-btn" aria-label="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            </button>
+            <input type="range" class="video-seekbar" min="0" max="100" value="0" step="0.1">
+            <span class="video-time">0:00 / 0:00</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Fitness Webapplicatie — IPitup</h3>
+          <p class="lead">Computer vision webapplicatie die via camera push-ups, pull-ups, dips en valpreventietests automatisch detecteert en telt. Gebouwd in samenwerking met IPitup.</p>
+          <ul class="highlights">
+            <li>MediaPipe: 33 lichaamspunten per frame voor posedetectie</li>
+            <li>Herhalingstelling via hoekmeting (bv. ellebooghoek)</li>
+            <li>Balans- en looptests voor valpreventie bij kinesisten</li>
+            <li>Docker-gecontaineriseerde architectuur (Laravel + Python server)</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag">MediaPipe</span>
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">Python / Flask</span>
+            <span class="tech-tag">Laravel</span>
+            <span class="tech-tag">Tailwind CSS</span>
+            <span class="tech-tag">Socket.IO</span>
+            <span class="tech-tag">Docker</span>
+          </div>
+          <div class="video-cta" style="justify-content:flex-end;">
+            Check de video
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 — Loopladder -->
+      <div class="project-row">
+        <div class="project-img">
+          <span class="project-tag tag-team">Team · IoT</span>
+          <span class="project-year">2025</span>
+          <img src="media/Picture1.png" alt="Interactieve Loopladder" />
+        </div>
+        <div class="project-info">
+          <h3>Interactieve Loopladder</h3>
+          <p class="lead">IoT-teamproject met 24 zelfgemaakte druksensoren die via Raspberry Pi en WebSockets real-time feedback geven in een spelwebapplicatie. Rol: Scrum Master.</p>
+          <ul class="highlights">
+            <li>24 analoge kanalen via MCP3008 ADC-chips (SPI)</li>
+            <li>Baseline-kalibratie & debouncing voor betrouwbare detectie</li>
+            <li>Real-time WebSocket koppeling hardware ↔ browser</li>
+            <li>7-pagina webapp met live spelweergave & klassement</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag">Raspberry Pi</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">Flask-SocketIO</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">WebSockets</span>
+            <span class="tech-tag">Agile / Scrum</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 — Snore Detector -->
+      <div class="project-row flip">
+        <div class="project-img">
+          <span class="project-tag tag-iot">IoT</span>
+          <span class="project-year">2024</span>
+          <img src="media/IMG_20240615_154458.jpg" alt="Snore Detector" />
+        </div>
+        <div class="project-info">
+          <h3>Snore Detector</h3>
+          <p class="lead">Een slaapmonitor gebaseerd op een Raspberry Pi die decibelniveaus meet en een alarm activeert bij overschrijding van een ingestelde drempel.</p>
+          <ul class="highlights">
+            <li>Raspberry Pi + decibelmeetsensor</li>
+            <li>Realtime geluidsmeting met drempeldetectie</li>
+            <li>Webinterface met HTML / CSS / JavaScript</li>
+            <li>Python backend voor sensoraansturing</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag">Raspberry Pi</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">HTML / CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <a href="https://www.instructables.com/Snore-Detector/" target="_blank" class="project-link">
+            Bekijk op Instructables
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
         </div>
       </div>
 
